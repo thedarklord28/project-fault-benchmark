@@ -1,0 +1,27 @@
+##27 DEC: PART 1 - TANK AND PUMP
+-Did: 
+    started with the code for the tank and pump, pumps when falls below 40 and stops when above 60. appends water level at each "second" to history which is used for plotting
+-Expected: 
+    plot shud look like mountains? with peaks and drops but doesnt go below 40 cause it starts at 50 and pumping begins when it falls below 40
+-Got:
+    expected plot. valley is at 39.5 since the drip rate is 0.5, and it begins pumping only when it falls BELOW 40, not at 40
+-Confused about:
+    why do we need 2 limits, why not just switch at some level? 40 and 60 are not even like the upper and lower limits so why
+    CLARIFIED: helps prevent constant switching bw levels, checked in simulation by setting both values to 50. high no of crests and valleys within a very small gap of 50.5 and 49.5. widening the gap reduces the no of switches but increases the swing in level for the same period of time and vice versa
+-Next: Add Noise
+
+##27&28 DEC: PART 2 - ADD NOISE
+-Did: 
+    so far, the controller reads the pure level of water in the tank, now we add noise of a sensor so it no longer sees the true value, but only what the sensor tells it. 
+    used an rng with seed and a normal distribution to add variation ie both process and measurement noise
+
+-Expected:
+    graph should look more or less the same with very slight variations in the process and slightly more significant variations in the measurements. sensor should follow the true value but with more noise
+    
+-Got:
+    as expected
+    
+-Confused about:
+    nothing
+-Next: 
+
