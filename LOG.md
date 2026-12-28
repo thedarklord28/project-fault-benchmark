@@ -15,13 +15,24 @@
     so far, the controller reads the pure level of water in the tank, now we add noise of a sensor so it no longer sees the true value, but only what the sensor tells it. 
     used an rng with seed and a normal distribution to add variation ie both process and measurement noise
 
+    added the switches
+
 -Expected:
     graph should look more or less the same with very slight variations in the process and slightly more significant variations in the measurements. sensor should follow the true value but with more noise
     
+    lesser "gap" more switches. unsure how noise will be affected
 -Got:
     as expected
+
+    5 switches for 40/60
+    180 switches for 50/50 with insane noise in both true and sensor value
+    2 switches for 20/80 with much less noise in both true and sensor value
     
 -Confused about:
     nothing
+
+    why does noise increase with reduced gap
+    CLARIFIED: noise DOES NOT CHANGE, it remains the same. it LOOKS bigger simply because of the smaller limits of the y axis in 50 50
+
 -Next: 
 
