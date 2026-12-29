@@ -34,5 +34,32 @@
     why does noise increase with reduced gap
     CLARIFIED: noise DOES NOT CHANGE, it remains the same. it LOOKS bigger simply because of the smaller limits of the y axis in 50 50
 
--Next: 
+-Next: Add faults
+
+##29 DEC: PART 2 - ADD FAULTS
+-Did: 
+    2 types of faults to be added
+        PHYSICAL FAULT: leak
+        INFORMATION FAULT: stuck
+    add var fault for abv and onset to control the onset time
+    added a flag to chk if fault is selected and if fault is onset
+    if flag is true then based on the fault do the following:
+        if leak, add a further drop of 0.15 in level
+        if stuck, then sensor stops changing
+
+-Expected:
+    for leak, the true value and sensor slope down more compared to earlier
+    for stuck, sensor value remains unchange, tue value unchanged
+    
+-Got:
+    as expected
+    when the sensor gets stuck, the true level keeps increasing or decreasing based on what was happening earlier since the reading is stuck and thats what the controller reads
+    
+    
+-Confused about:
+    do we need to handle when the sensor is stuck and the level goes below 0 or above 100 or do we leave it as is?
+
+-Next:
+
+
 

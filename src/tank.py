@@ -16,9 +16,9 @@ for t in range(200):
     reading=level+rng.normal(0,0.5) #measurement noise
 
     was_on=pump
-    if level<LOW:
+    if reading<LOW:
         pump=True
-    elif level>HIGH:
+    elif reading>HIGH:
         pump=False
     if pump!=was_on:
         switches+=1
