@@ -58,8 +58,9 @@
     
 -Confused about:
     do we need to handle when the sensor is stuck and the level goes below 0 or above 100 or do we leave it as is?
+    CLARIFIED: done in the next part
 
--Next:
+-Next: Add threshold alarm
 
 
 

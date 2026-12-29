@@ -5,7 +5,7 @@ rng=np.random.default_rng(1)
 
 level=50.0
 LOW,HIGH=40,60
-FAULT="stuck" #none, stuck, leak
+FAULT="leak" #none, stuck, leak
 ONSET=50
 
 flag=False
@@ -14,7 +14,7 @@ true,measured=[],[]
 switches=0
 prevReading=0
 
-for t in range(200):
+for t in range(600):
     if t>=ONSET and FAULT!="none":
         flag=True
     
