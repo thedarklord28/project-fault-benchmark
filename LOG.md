@@ -36,7 +36,7 @@
 
 -Next: Add faults
 
-##29 DEC: PART 2 - ADD FAULTS
+##29 DEC: PART 3 - ADD FAULTS
 -Did: 
     2 types of faults to be added
         PHYSICAL FAULT: leak
@@ -61,6 +61,23 @@
     CLARIFIED: done in the next part
 
 -Next: Add threshold alarm
+
+##29 DEC: PART 4 - ADD THRESHOLD ALARM
+-Did: 
+    any reading outside the normal high and low limits can automatically be flagged as some error
+    add an alarm for this
+
+-Expected:
+    
+    
+-Got:
+    
+    
+    
+-Confused about:
+    
+
+-Next: 
 
 
 
