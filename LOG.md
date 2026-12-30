@@ -66,16 +66,31 @@
 -Did: 
     any reading outside the normal high and low limits can automatically be flagged as some error
     add an alarm for this
+    first alarm time noted when first reading outside the expected limits
 
 -Expected:
-    
+    should note at time line when level climbs outside the limits
     
 -Got:
+    for leak, they mostly stay within the limit only slope changes
+    for stuck, since it is stuck, true value keeps increasing or decreasing while the sensor remains whever it was at and thus we dont get an alarm since it was within the acceptable range
     
-    
+    *a leak makes rises slower and falls faster
     
 -Confused about:
-    
+    so stuck never raises an alarm?
+    what happens if we increase the drip rate?
+    drip rate=0.5
+        outflow is now 0.5 usage + 0.5 leak = 1.0, exactly what the pump supplies, so we get fuzziness
+    what happens if we make it 45 55 will it raise the alarm?
+    OBSERVED: no alarm raised
+
+    how does sensor match well on the downward slope but so much noise on upward
+    Same noise on both slopes. The sensor error is 0.5 everywhere; it's just easier to see on the slow one.
+
+    Rising: pump adds 1.0, outflow is 0.5 + 0.4 = 0.9, so the level climbs only 0.1 per second. Noise of 0.5 is much bigger than that, so the line looks jagged, and there are about 100 seconds of it.
+    Falling: pump off, so it drops 0.9 per second. The same jitter is small compared with the movement, and the whole fall is only about 11 points, so it hides in the steep line.
+
 
 -Next: 
 
